@@ -1,6 +1,32 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17993291158"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17993291158');
+</script>
+<!-- Event snippet for CLIQUE WPP conversion page -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-17993291158/wuNgCIrSh8wcEJar74ND',
+      'value': 1.0,
+      'currency': 'BRL',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Brechó Inuit — Moda de Luxo no Rio de Janeiro</title>
@@ -31,7 +57,7 @@
       <img src="images/LOGO_horizontal_letras%20brancas_RGB.png" alt="Brechó Inuit">
     </a>
     <nav class="header-nav" aria-label="Navegação principal">
-      <a class="nav-link nav-link--cta" href="https://wa.me/5521972637247?text=Olá!%20Fiquei%20interessada%20em%20um%20artigo%20da%20curadoria%20Inuit%20e%20gostaria%20de%20receber%20mais%20informações.%20Poderiam%20me%20ajudar?" target="_blank" rel="noopener">Contato</a>
+      <a class="nav-link nav-link--cta" href="https://wa.me/5521972637247?text=Olá!%20Fiquei%20interessada%20em%20um%20artigo%20da%20curadoria%20Inuit%20e%20gostaria%20de%20receber%20mais%20informações.%20Poderiam%20me%20ajudar?" target="_blank" rel="noopener" onclick="gtag_report_conversion();">Contato</a>
       <a class="nav-link" href="https://www.instagram.com/inuit.brecho/" target="_blank" rel="noopener">Instagram</a>
     </nav>
   </div>
@@ -49,7 +75,7 @@
       <p class="hero-subtitle reveal">Peças exclusivas, curadoria impecável e o charme atemporal da moda de alto padrão.</p>
       <p class="hero-welcome reveal">Bem-vindo(a) ao brechó que redefine o luxo no coração do Rio.</p>
       <div class="hero-actions reveal">
-        <a class="btn btn--primary" href="https://wa.me/5521972637247?text=Olá!%20Fiquei%20interessada%20em%20um%20artigo%20da%20curadoria%20Inuit%20e%20gostaria%20de%20receber%20mais%20informações.%20Poderiam%20me%20ajudar?" target="_blank" rel="noopener">Entre em Contato</a>
+        <a class="btn btn--primary" href="https://wa.me/5521972637247?text=Olá!%20Fiquei%20interessada%20em%20um%20artigo%20da%20curadoria%20Inuit%20e%20gostaria%20de%20receber%20mais%20informações.%20Poderiam%20me%20ajudar?" target="_blank" rel="noopener" onclick="gtag_report_conversion();">Entre em Contato</a>
         <a class="btn btn--outline" href="https://www.instagram.com/inuit.brecho/" target="_blank" rel="noopener">Visite Nosso Instagram</a>
       </div>
     </div>
@@ -168,7 +194,7 @@
         <p class="contact-text">Tem interesse em alguma peça do nosso acervo ou deseja vender itens de luxo? Entre em contato conosco e nossa equipe responderá com toda atenção que você merece.</p>
 
         <div class="contact-actions">
-          <a class="btn btn--primary" href="https://wa.me/5521972637247?text=Olá!%20Fiquei%20interessada%20em%20um%20artigo%20da%20curadoria%20Inuit%20e%20gostaria%20de%20receber%20mais%20informações.%20Poderiam%20me%20ajudar?" target="_blank" rel="noopener">📱 WhatsApp</a>
+          <a class="btn btn--primary" href="https://wa.me/5521972637247?text=Olá!%20Fiquei%20interessada%20em%20um%20artigo%20da%20curadoria%20Inuit%20e%20gostaria%20de%20receber%20mais%20informações.%20Poderiam%20me%20ajudar?" target="_blank" rel="noopener" onclick="gtag_report_conversion();">📱 WhatsApp</a>
           <a class="btn btn--outline" href="https://www.instagram.com/inuit.brecho/" target="_blank" rel="noopener">📸 Instagram</a>
         </div>
 
